@@ -1,7 +1,7 @@
 {
   "name": "victormgomes/rest-messages",
   "description": "Standardized message responses for REST resources",
-  "version": "0.0.3",
+  "version": "1.0.0",
   "keywords": [
     "Victor M. Gomes",
     "laravel",
